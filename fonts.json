@@ -1,0 +1,666 @@
+{
+  "version": 1,
+  "updated": "2026-12-21",
+  "base": "https://raw.githubusercontent.com/amirrazagi/Danlodmrc/main/",
+  "categories": [
+    {
+      "id": "text",
+      "fa": "متنی و رسمی",
+      "en": "Text & Sans"
+    },
+    {
+      "id": "display",
+      "fa": "تیتر و نمایشی",
+      "en": "Display & Headline"
+    },
+    {
+      "id": "handwriting",
+      "fa": "دستنویس",
+      "en": "Handwriting"
+    },
+    {
+      "id": "calligraphy",
+      "fa": "خوشنویسی",
+      "en": "Calligraphy"
+    }
+  ],
+  "families": [
+    {
+      "id": "anjoman",
+      "name": "Anjoman",
+      "category": "text",
+      "weights": [
+        {
+          "file": "text/anjoman/anjoman-thin.ttf",
+          "weight": "thin",
+          "label": "Thin",
+          "label_fa": "نازک",
+          "size": 92676
+        },
+        {
+          "file": "text/anjoman/anjoman-extralight.ttf",
+          "weight": "extralight",
+          "label": "ExtraLight",
+          "label_fa": "فوق‌روشن",
+          "size": 91348
+        },
+        {
+          "file": "text/anjoman/anjoman-medium.ttf",
+          "weight": "medium",
+          "label": "Medium",
+          "label_fa": "متوسط",
+          "size": 90232
+        },
+        {
+          "file": "text/anjoman/anjoman-semibold.ttf",
+          "weight": "semibold",
+          "label": "SemiBold",
+          "label_fa": "نیمه‌ضخیم",
+          "size": 91136
+        },
+        {
+          "file": "text/anjoman/anjoman-extrabold.ttf",
+          "weight": "extrabold",
+          "label": "ExtraBold",
+          "label_fa": "فوق‌ضخیم",
+          "size": 94732
+        },
+        {
+          "file": "text/anjoman/anjoman-ultrabold.ttf",
+          "weight": "ultrabold",
+          "label": "UltraBold",
+          "label_fa": "بسیار ضخیم",
+          "size": 94892
+        },
+        {
+          "file": "text/anjoman/anjoman-black.ttf",
+          "weight": "black",
+          "label": "Black",
+          "label_fa": "سیاه",
+          "size": 98864
+        },
+        {
+          "file": "text/anjoman/anjoman-heavy.ttf",
+          "weight": "heavy",
+          "label": "Heavy",
+          "label_fa": "سنگین",
+          "size": 98068
+        }
+      ]
+    },
+    {
+      "id": "dana",
+      "name": "Dana",
+      "category": "text",
+      "weights": [
+        {
+          "file": "text/dana/dana-thin.ttf",
+          "weight": "thin",
+          "label": "Thin",
+          "label_fa": "نازک",
+          "size": 43728
+        },
+        {
+          "file": "text/dana/dana-extralight.ttf",
+          "weight": "extralight",
+          "label": "ExtraLight",
+          "label_fa": "فوق‌روشن",
+          "size": 45184
+        },
+        {
+          "file": "text/dana/dana-light.ttf",
+          "weight": "light",
+          "label": "Light",
+          "label_fa": "روشن",
+          "size": 44872
+        },
+        {
+          "file": "text/dana/dana-regular.ttf",
+          "weight": "regular",
+          "label": "Regular",
+          "label_fa": "معمولی",
+          "size": 44764
+        },
+        {
+          "file": "text/dana/dana-medium.ttf",
+          "weight": "medium",
+          "label": "Medium",
+          "label_fa": "متوسط",
+          "size": 44560
+        },
+        {
+          "file": "text/dana/dana-demibold.ttf",
+          "weight": "demibold",
+          "label": "DemiBold",
+          "label_fa": "نیمه‌ضخیم",
+          "size": 44428
+        },
+        {
+          "file": "text/dana/dana-bold.ttf",
+          "weight": "bold",
+          "label": "Bold",
+          "label_fa": "ضخیم",
+          "size": 44180
+        },
+        {
+          "file": "text/dana/dana-extrabold.ttf",
+          "weight": "extrabold",
+          "label": "ExtraBold",
+          "label_fa": "فوق‌ضخیم",
+          "size": 44324
+        },
+        {
+          "file": "text/dana/dana-ultrabold.ttf",
+          "weight": "ultrabold",
+          "label": "UltraBold",
+          "label_fa": "بسیار ضخیم",
+          "size": 44252
+        },
+        {
+          "file": "text/dana/dana-black.ttf",
+          "weight": "black",
+          "label": "Black",
+          "label_fa": "سیاه",
+          "size": 42748
+        }
+      ]
+    },
+    {
+      "id": "iransans",
+      "name": "IRANSans",
+      "category": "text",
+      "weights": [
+        {
+          "file": "text/iransans/iransans-regular.ttf",
+          "weight": "regular",
+          "label": "Regular",
+          "label_fa": "معمولی",
+          "size": 104296
+        },
+        {
+          "file": "text/iransans/iransans-ultralight.ttf",
+          "weight": "ultralight",
+          "label": "UltraLight",
+          "label_fa": "بسیار روشن",
+          "size": 102516
+        },
+        {
+          "file": "text/iransans/iransans-light.ttf",
+          "weight": "light",
+          "label": "Light",
+          "label_fa": "روشن",
+          "size": 97244
+        },
+        {
+          "file": "text/iransans/iransans-medium.ttf",
+          "weight": "medium",
+          "label": "Medium",
+          "label_fa": "متوسط",
+          "size": 92576
+        },
+        {
+          "file": "text/iransans/iransans-bold.ttf",
+          "weight": "bold",
+          "label": "Bold",
+          "label_fa": "ضخیم",
+          "size": 100628
+        },
+        {
+          "file": "text/iransans/iransans-black.ttf",
+          "weight": "black",
+          "label": "Black",
+          "label_fa": "سیاه",
+          "size": 98216
+        }
+      ]
+    },
+    {
+      "id": "iransansdn",
+      "name": "IRANSansDN",
+      "category": "text",
+      "weights": [
+        {
+          "file": "text/iransansdn/iransansdn-regular.ttf",
+          "weight": "regular",
+          "label": "Regular",
+          "label_fa": "معمولی",
+          "size": 60716
+        },
+        {
+          "file": "text/iransansdn/iransansdn-light.ttf",
+          "weight": "light",
+          "label": "Light",
+          "label_fa": "روشن",
+          "size": 59632
+        },
+        {
+          "file": "text/iransansdn/iransansdn-bold.ttf",
+          "weight": "bold",
+          "label": "Bold",
+          "label_fa": "ضخیم",
+          "size": 58908
+        }
+      ]
+    },
+    {
+      "id": "iranyekan",
+      "name": "IRANYekan",
+      "category": "text",
+      "weights": [
+        {
+          "file": "text/iranyekan/iranyekan-thin.ttf",
+          "weight": "thin",
+          "label": "Thin",
+          "label_fa": "نازک",
+          "size": 62616
+        },
+        {
+          "file": "text/iranyekan/iranyekan-light.ttf",
+          "weight": "light",
+          "label": "Light",
+          "label_fa": "روشن",
+          "size": 60524
+        },
+        {
+          "file": "text/iranyekan/iranyekan-regular.ttf",
+          "weight": "regular",
+          "label": "Regular",
+          "label_fa": "معمولی",
+          "size": 59452
+        },
+        {
+          "file": "text/iranyekan/iranyekan-medium.ttf",
+          "weight": "medium",
+          "label": "Medium",
+          "label_fa": "متوسط",
+          "size": 59592
+        },
+        {
+          "file": "text/iranyekan/iranyekan-bold.ttf",
+          "weight": "bold",
+          "label": "Bold",
+          "label_fa": "ضخیم",
+          "size": 58788
+        },
+        {
+          "file": "text/iranyekan/iranyekan-extrabold.ttf",
+          "weight": "extrabold",
+          "label": "ExtraBold",
+          "label_fa": "فوق‌ضخیم",
+          "size": 59084
+        },
+        {
+          "file": "text/iranyekan/iranyekan-extrablack.ttf",
+          "weight": "extrablack",
+          "label": "ExtraBlack",
+          "label_fa": "فوق‌سیاه",
+          "size": 60264
+        },
+        {
+          "file": "text/iranyekan/iranyekan-black.ttf",
+          "weight": "black",
+          "label": "Black",
+          "label_fa": "سیاه",
+          "size": 58580
+        }
+      ]
+    },
+    {
+      "id": "kalameh",
+      "name": "Kalameh",
+      "category": "text",
+      "weights": [
+        {
+          "file": "text/kalameh/kalameh-regular.ttf",
+          "weight": "regular",
+          "label": "Regular",
+          "label_fa": "معمولی",
+          "size": 129192
+        },
+        {
+          "file": "text/kalameh/kalameh-black.ttf",
+          "weight": "black",
+          "label": "Black",
+          "label_fa": "سیاه",
+          "size": 117444
+        }
+      ]
+    },
+    {
+      "id": "omid",
+      "name": "Omid",
+      "category": "text",
+      "weights": [
+        {
+          "file": "text/omid/omid-ultralight.ttf",
+          "weight": "ultralight",
+          "label": "UltraLight",
+          "label_fa": "بسیار روشن",
+          "size": 95508
+        },
+        {
+          "file": "text/omid/omid-light.ttf",
+          "weight": "light",
+          "label": "Light",
+          "label_fa": "روشن",
+          "size": 95420
+        },
+        {
+          "file": "text/omid/omid-regular.ttf",
+          "weight": "regular",
+          "label": "Regular",
+          "label_fa": "معمولی",
+          "size": 94408
+        },
+        {
+          "file": "text/omid/omid-bold.ttf",
+          "weight": "bold",
+          "label": "Bold",
+          "label_fa": "ضخیم",
+          "size": 94028
+        }
+      ]
+    },
+    {
+      "id": "iranblack",
+      "name": "IRANBlack",
+      "category": "display",
+      "weights": [
+        {
+          "file": "display/iranblack/iranblack.ttf",
+          "weight": "regular",
+          "label": "Regular",
+          "label_fa": "معمولی",
+          "size": 99896
+        }
+      ]
+    },
+    {
+      "id": "iransharp",
+      "name": "IRANSharp",
+      "category": "display",
+      "weights": [
+        {
+          "file": "display/iransharp/iransharp-regular.ttf",
+          "weight": "regular",
+          "label": "Regular",
+          "label_fa": "معمولی",
+          "size": 97048
+        },
+        {
+          "file": "display/iransharp/iransharp-bold.ttf",
+          "weight": "bold",
+          "label": "Bold",
+          "label_fa": "ضخیم",
+          "size": 95728
+        }
+      ]
+    },
+    {
+      "id": "iran-rounded",
+      "name": "IRAN Rounded",
+      "category": "display",
+      "weights": [
+        {
+          "file": "display/iran-rounded/iran-rounded.ttf",
+          "weight": "regular",
+          "label": "Regular",
+          "label_fa": "معمولی",
+          "size": 170064
+        }
+      ]
+    },
+    {
+      "id": "daal",
+      "name": "Daal",
+      "category": "display",
+      "weights": [
+        {
+          "file": "display/daal/daal-extralight.ttf",
+          "weight": "extralight",
+          "label": "ExtraLight",
+          "label_fa": "فوق‌روشن",
+          "size": 80624
+        },
+        {
+          "file": "display/daal/daal-regular.ttf",
+          "weight": "regular",
+          "label": "Regular",
+          "label_fa": "معمولی",
+          "size": 78560
+        },
+        {
+          "file": "display/daal/daal-black.ttf",
+          "weight": "black",
+          "label": "Black",
+          "label_fa": "سیاه",
+          "size": 72432
+        }
+      ]
+    },
+    {
+      "id": "ebtekar",
+      "name": "Ebtekar",
+      "category": "display",
+      "weights": [
+        {
+          "file": "display/ebtekar/ebtekar.ttf",
+          "weight": "regular",
+          "label": "Regular",
+          "label_fa": "معمولی",
+          "size": 139944
+        }
+      ]
+    },
+    {
+      "id": "ebtekar-inline",
+      "name": "Ebtekar Inline",
+      "category": "display",
+      "weights": [
+        {
+          "file": "display/ebtekar-inline/ebtekar-inline.ttf",
+          "weight": "regular",
+          "label": "Regular",
+          "label_fa": "معمولی",
+          "size": 178312
+        }
+      ]
+    },
+    {
+      "id": "irandorandis",
+      "name": "IRANDorandis",
+      "category": "display",
+      "weights": [
+        {
+          "file": "display/irandorandis/irandorandis.ttf",
+          "weight": "regular",
+          "label": "Regular",
+          "label_fa": "معمولی",
+          "size": 245388
+        }
+      ]
+    },
+    {
+      "id": "maneli",
+      "name": "Maneli",
+      "category": "handwriting",
+      "weights": [
+        {
+          "file": "handwriting/maneli/maneli.ttf",
+          "weight": "regular",
+          "label": "Regular",
+          "label_fa": "معمولی",
+          "size": 211132
+        }
+      ]
+    },
+    {
+      "id": "nazaninrahmanian",
+      "name": "NazaninRahmanian",
+      "category": "handwriting",
+      "weights": [
+        {
+          "file": "handwriting/nazaninrahmanian/nazaninrahmanian.ttf",
+          "weight": "regular",
+          "label": "Regular",
+          "label_fa": "معمولی",
+          "size": 633008
+        }
+      ]
+    },
+    {
+      "id": "forogh-shojazadeh",
+      "name": "Forogh Shojazadeh",
+      "category": "handwriting",
+      "weights": [
+        {
+          "file": "handwriting/forogh-shojazadeh/forogh-shojazadeh.ttf",
+          "weight": "regular",
+          "label": "Regular",
+          "label_fa": "معمولی",
+          "size": 86760
+        }
+      ]
+    },
+    {
+      "id": "hoda-torabikhah",
+      "name": "Hoda Torabikhah",
+      "category": "handwriting",
+      "weights": [
+        {
+          "file": "handwriting/hoda-torabikhah/hoda-torabikhah.ttf",
+          "weight": "regular",
+          "label": "Regular",
+          "label_fa": "معمولی",
+          "size": 64192
+        }
+      ]
+    },
+    {
+      "id": "hamideh-saeian",
+      "name": "Hamideh Saeian",
+      "category": "handwriting",
+      "weights": [
+        {
+          "file": "handwriting/hamideh-saeian/hamideh-saeian.ttf",
+          "weight": "regular",
+          "label": "Regular",
+          "label_fa": "معمولی",
+          "size": 175484
+        }
+      ]
+    },
+    {
+      "id": "rahrovan",
+      "name": "Rahrovan",
+      "category": "handwriting",
+      "weights": [
+        {
+          "file": "handwriting/rahrovan/rahrovan.ttf",
+          "weight": "regular",
+          "label": "Regular",
+          "label_fa": "معمولی",
+          "size": 210428
+        }
+      ]
+    },
+    {
+      "id": "aviny",
+      "name": "Aviny",
+      "category": "calligraphy",
+      "weights": [
+        {
+          "file": "calligraphy/aviny/aviny.ttf",
+          "weight": "regular",
+          "label": "Regular",
+          "label_fa": "معمولی",
+          "size": 276144
+        }
+      ]
+    },
+    {
+      "id": "atabay",
+      "name": "Atabay",
+      "category": "calligraphy",
+      "weights": [
+        {
+          "file": "calligraphy/atabay/atabay.ttf",
+          "weight": "regular",
+          "label": "Regular",
+          "label_fa": "معمولی",
+          "size": 41568
+        }
+      ]
+    },
+    {
+      "id": "yekta",
+      "name": "Yekta",
+      "category": "calligraphy",
+      "weights": [
+        {
+          "file": "calligraphy/yekta/yekta.ttf",
+          "weight": "regular",
+          "label": "Regular",
+          "label_fa": "معمولی",
+          "size": 56980
+        }
+      ]
+    },
+    {
+      "id": "zahra-roosta",
+      "name": "Zahra Roosta",
+      "category": "calligraphy",
+      "weights": [
+        {
+          "file": "calligraphy/zahra-roosta/zahra-roosta.ttf",
+          "weight": "regular",
+          "label": "Regular",
+          "label_fa": "معمولی",
+          "size": 75884
+        }
+      ]
+    },
+    {
+      "id": "fateme-faramarzian",
+      "name": "Fateme Faramarzian",
+      "category": "calligraphy",
+      "weights": [
+        {
+          "file": "calligraphy/fateme-faramarzian/fateme-faramarzian.ttf",
+          "weight": "regular",
+          "label": "Regular",
+          "label_fa": "معمولی",
+          "size": 62672
+        }
+      ]
+    },
+    {
+      "id": "mahboubeh-mehravar",
+      "name": "Mahboubeh Mehravar",
+      "category": "calligraphy",
+      "weights": [
+        {
+          "file": "calligraphy/mahboubeh-mehravar/mahboubeh-mehravar.ttf",
+          "weight": "regular",
+          "label": "Regular",
+          "label_fa": "معمولی",
+          "size": 67412
+        }
+      ]
+    },
+    {
+      "id": "fedra-arabic-display",
+      "name": "Fedra Arabic Display",
+      "category": "display",
+      "weights": [
+        {
+          "file": "display/fedra-arabic-display/fedra-arabic-display-black.ttf",
+          "weight": "black",
+          "label": "Black",
+          "label_fa": "سیاه",
+          "size": 109980
+        }
+      ]
+    }
+  ]
+}
