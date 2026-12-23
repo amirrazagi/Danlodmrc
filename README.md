@@ -1,20 +1,14 @@
-# MRC Fonts · مخزن فونتهای برنامهٔ FontGram
+# MRC Fonts · بایگانی
 
-فونتهای این مخزن به‌صورت **پوشهپوشه** بر اساس دسته سازماندهی شدهاند و برنامهٔ FontGram از روی فهرست `fonts.json` آنها را نمایش میدهد و هرکس هر فونتی را خواست دانلود میکند.
+این مخزن **بایگانی** بستهٔ کامل فونتها است: ۳۸ فایل زیپ، در مجموع ۷٬۸۷۲ فونت (TrueType) در پنج گروه زبانی.
 
-## دستهها
+نسخههای **سازماندهیشده و قابل دانلود تکی** (برای برنامهٔ FontGram و فروشگاه فونت) در این مخزنها نگهداری میشوند:
 
-| پوشه | دسته |
-|---|---|
-| `text/` | متنی و رسمی (IRANSans، IRANYekan، Dana، Anjoman، Kalameh، Omid، IRANSansDN) |
-| `display/` | تیتر و نمایشی (IRANBlack، IRANSharp، IRAN Rounded، Daal، Ebtekar، Ebtekar Inline، IRANDorandis، Fedra Arabic Display) |
-| `handwriting/` | دستنویس (Maneli، NazaninRahmanian، Forogh Shojazadeh، Hoda Torabikhah، Hamideh Saeian، Rahrovan) |
-| `calligraphy/` | خوشنویسی (Aviny، Atabay، Yekta، Zahra Roosta، Fateme Faramarzian، Mahboubeh Mehravar) |
+| مخزن | گروه | خانواده‌ها |
+|---|---|---|
+| [MRC-Fonts-Fa](https://github.com/amirrazagi/MRC-Fonts-Fa) | فارسی | ۲٬۴۵۷ |
+| [MRC-Fonts-En](https://github.com/amirrazagi/MRC-Fonts-En) | انگلیسی | ۲٬۸۹۹ |
+| [MRC-Fonts-Ar](https://github.com/amirrazagi/MRC-Fonts-Ar) | عربی | ۱۲۳ |
+| [MRC-Fonts-Symbols](https://github.com/amirrazagi/MRC-Fonts-Symbols) | نمادها و طرح‌ها | ۲۲۱ |
 
-## ساختار
-
-```
-<دسته>/<خانواده>/<خانواده>-<وزن>.ttf
-```
-
-همهٔ فونتها فرمت TrueType (`.ttf`) و مستقیماً در اندروید قابل بارگذاریاند. فهرست کامل با آدرس، حجم و وزن هر فایل در `fonts.json` است؛ برنامه از `base` + مسیر `file` هر وزن، آدرس دانلود را میسازد.
+ساختار هر مخزن: `<دسته>/<خانواده>/<خانواده>-<وزن>.ttf` به‌همراه فهرست `fonts.json`.
